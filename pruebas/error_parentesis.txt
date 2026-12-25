@@ -1,5 +1,33 @@
+
 int main() {
-    int numero = (10 + 5;
-    printf("Hola mundo"));
+
+    int a = 10;
+    int b = 5;
+
+    // Error 1: falta un parentesis de cierre
+    int resultado = (a + b;
+
+    // Error 2: falta un  parentesis de cierre
+    int resultado2 = ((a + b) * 2;
+
+    // Error 3: parentesis de cierre sin apertura
+    int resultado3 = a + b);
+
+    // Error 4: cierre antes de apertura
+    int resultado4 = )a + b(;
+
+    // Error 5: varios cierres sin apertura
+    int resultado5 = a + b));
+
+    // Error 6: apertura sin ningun cierre
+    int resultado6 = (((a + b);
+
+    // Error 7: dos cierres y una apertura
+    int resultado7 = (a + b));
+
+    // Error 8: cierre al inicio de la expresion
+    int resultado8 = )a * b;
+
     return 0;
 }
+

@@ -1,0 +1,30 @@
+
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    int b = 5;
+    int c = 2;
+
+    int resultado = ((a + b) * c);
+
+    printf("%d", (a + 1));
+    printf("%d", ((a + b) * c));
+
+    if ((a > b) && (b > c)) {
+        printf("Condicion correcta");
+    }
+
+    if (a == (b + c)) {
+        resultado = (a * (b + c));
+    }
+
+    int division = (a / (b + c));
+
+    while ((a > 0) && (b > 0)) {
+        a--;
+        b--;
+    }
+
+    return 0;
+}
