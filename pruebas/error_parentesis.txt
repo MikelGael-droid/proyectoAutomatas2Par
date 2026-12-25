@@ -1,0 +1,5 @@
+int main() {
+    int numero = (10 + 5;
+    printf("Hola mundo"));
+    return 0;
+}
